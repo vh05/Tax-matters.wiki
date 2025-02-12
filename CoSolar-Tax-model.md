@@ -1,4 +1,4 @@
-# 1. The INR generated from selling electricity taxable in India ?****
+# 1. The INR generated from selling electricity taxable in India ?
 Yes, the income generated from selling electricity in India is taxable. The taxation depends on the entity selling electricity and the nature of the transaction. Here’s how it works:
 
 ### 1. **For Individuals & Residential Solar Owners (Net Metering)**
